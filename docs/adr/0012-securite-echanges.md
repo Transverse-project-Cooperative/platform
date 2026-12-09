@@ -19,7 +19,7 @@ Les deux plateformes échangent par internet dans les deux sens : lecture du ré
 3. **Webhooks protégés par une adresse secrète, sans signature** : une adresse finit tôt ou tard dans des journaux, et rien ne prouve alors l'origine du message.
 
 ## Conséquences
-- **Coût** : 7 secrets côté Tech Lead, soit 0,06 $ par mois au-delà de l'offre gratuite de Secret Manager.
+- **Coût** : 6 secrets côté Tech Lead (deux clés d'API, trois secrets de webhook, la clé Brevo), dans l'offre gratuite de Secret Manager. La clé qui permet à n8n d'appeler le simulateur reste côté NoCode.
 - **Carbone** : relances limitées à 3 et relecture incrémentale, pas de rechargement complet.
 - **Performance** : la vérification d'une signature prend moins d'une milliseconde.
 - **Risques** : une clé exposée est remplacée tout de suite. La fenêtre de 5 minutes suppose des serveurs à l'heure, ce qui est le cas sur Google Cloud et Supabase. Une signature fausse, un horodatage trop ancien ou une clé absente doivent répondre 401, et ces cas sont testés en CI.
