@@ -6,8 +6,7 @@ Plateforme Tech Lead du projet transverse .decode (PST1, RNCP38822 bloc 2) : sto
 | Dossier | Rôle |
 |---|---|
 | `functions/` | Cloud Functions (Node.js / TypeScript) : API REST, déclencheurs Firestore |
-| `web/` | Back-office React |
-| `purchasing-simulator/` | Simulateur de centrale d'achat (service séparé avec API et webhooks) |
+| `web/` | Back-office Vue.js (coopérative et admin) |
 | `pipeline/` | Collecte et traitement des données, stockage analytique, analyses |
 | `docs/adr/` | Décisions d'architecture (ADR) |
 | `docs/architecture/` | Schémas C4, BPMN, UML |
